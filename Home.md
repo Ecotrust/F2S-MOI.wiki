@@ -1,3 +1,4 @@
 Welcome to the F2S-MOI wiki!
 
-[Models and Relationships](Models_and_Relationships)
+* [Models and Relationships](Models_and_Relationships)
+* [Resources](Resources)
