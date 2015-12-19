@@ -24,4 +24,21 @@
 * create a database user (PostgeSQL)
 * Create the new DB (PostgreSQL)
 
+##Install wagtail
+* easy_install-2.7 install wagtail==1.2
+
+##Update settings
+* `vim moi/settings/base.py`
+* update database settings with the user and password created above
+
+##Update Apache
+* `cp webapps/f2smoi/apache2/conf/httpd.conf webapps/f2smoi/apache2/conf/httpd.conf.original`
+* `vim webapps/f2smoi/apache2/conf/httpd.conf`
+* Change the following:
+  * WSGIDaemonProcess f2smoi processes=2 threads=12 python-path=/home/f2smoi/webapps/f2smoi/F2S-MOI:/home/f2smoi/webapps/f2smoi/F2S-MOI/moi:/home/f2smoi/webapps/f2smoi/lib/python2.7
+  * WSGIScriptAlias / /home/f2smoi/webapps/f2smoi/F2S-MOI/moi/moi/wsgi.py
+* webapps/f2smoi/apache2/bin/restart
+
+
+
 ##More Coming Soon!
