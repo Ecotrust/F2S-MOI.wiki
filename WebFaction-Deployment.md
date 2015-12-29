@@ -28,8 +28,10 @@
 * easy_install-2.7 install wagtail==1.2
 
 ##Update settings
-* `vim moi/settings/base.py`
-* update database settings with the user and password created above
+* `cp moi/settings/production_template.py moi/settings/production.py`
+  * update database settings with the user and password created above
+* `vim moi/settings/__init__.py`
+  * import production, not dev
 
 ##Update Apache
 * `cp webapps/f2smoi/apache2/conf/httpd.conf webapps/f2smoi/apache2/conf/httpd.conf.original`
