@@ -35,7 +35,7 @@
 
 ##Load DB Schema
 * `python manage.py migrate`
-* `python manage.py createsuperuser'
+* `python manage.py createsuperuser`
 
 ##Update Apache
 * `cp webapps/f2smoi/apache2/conf/httpd.conf webapps/f2smoi/apache2/conf/httpd.conf.original`
