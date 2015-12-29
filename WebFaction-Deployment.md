@@ -33,6 +33,10 @@
 * `vim moi/settings/__init__.py`
   * import production, not dev
 
+##Load DB Schema
+* `python manage.py migrate`
+* `python manage.py createsuperuser'
+
 ##Update Apache
 * `cp webapps/f2smoi/apache2/conf/httpd.conf webapps/f2smoi/apache2/conf/httpd.conf.original`
 * `vim webapps/f2smoi/apache2/conf/httpd.conf`
@@ -41,6 +45,3 @@
   * WSGIScriptAlias / /home/f2smoi/webapps/f2smoi/F2S-MOI/moi/moi/wsgi.py
 * webapps/f2smoi/apache2/bin/restart
 
-
-
-##More Coming Soon!
