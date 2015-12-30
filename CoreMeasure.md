@@ -7,13 +7,13 @@
 * main_content
 * image
 * order
-* widget_type
 * context
 
 ## Metric
 * CoreMeasure(FK)
 * Context
 * source(FK)
+* widget_type
 
 ## MeasureDataPoint
 * Metric(FK)
