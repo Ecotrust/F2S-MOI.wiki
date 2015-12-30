@@ -10,11 +10,14 @@
 * widget_type
 * context
 
-## MeasureDataPoint
+## Metric
 * CoreMeasure(FK)
 * Context
+* source(FK)
+
+## MeasureDataPoint
+* Metric(FK)
 * link
 * value
 * date
 * image
-* source(FK)
