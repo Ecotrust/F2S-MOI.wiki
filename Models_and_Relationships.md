@@ -7,7 +7,7 @@
     * Sector
       * Priority Outcome
         * Indicator
-          * Core Measure
+          * [Core Measure](CoreMeasure)
             * Data Visualization
           * Recommendation
             * 'Success Story' is build within this model
